@@ -1,0 +1,124 @@
+{
+  "taxYear": 2026,
+  "updatedAt": "2026-09-27",
+  "source": "IRS Revenue Procedure 2025-32; SSA 2026 COLA fact sheet; state DOR published rates",
+  "federal": {
+    "supplementalFlatRate": 0.22,
+    "supplementalRateOver1M": 0.37,
+    "brackets": {
+      "single": [
+        { "rate": 0.10, "upTo": 12400 },
+        { "rate": 0.12, "upTo": 50400 },
+        { "rate": 0.22, "upTo": 105700 },
+        { "rate": 0.24, "upTo": 201775 },
+        { "rate": 0.32, "upTo": 256225 },
+        { "rate": 0.35, "upTo": 640600 },
+        { "rate": 0.37, "upTo": null }
+      ],
+      "marriedJoint": [
+        { "rate": 0.10, "upTo": 24800 },
+        { "rate": 0.12, "upTo": 100800 },
+        { "rate": 0.22, "upTo": 211400 },
+        { "rate": 0.24, "upTo": 403550 },
+        { "rate": 0.32, "upTo": 512450 },
+        { "rate": 0.35, "upTo": 768700 },
+        { "rate": 0.37, "upTo": null }
+      ],
+      "marriedSeparate": [
+        { "rate": 0.10, "upTo": 12400 },
+        { "rate": 0.12, "upTo": 50400 },
+        { "rate": 0.22, "upTo": 105700 },
+        { "rate": 0.24, "upTo": 201775 },
+        { "rate": 0.32, "upTo": 256225 },
+        { "rate": 0.35, "upTo": 320300 },
+        { "rate": 0.37, "upTo": null }
+      ],
+      "headOfHousehold": [
+        { "rate": 0.10, "upTo": 17700 },
+        { "rate": 0.12, "upTo": 67450 },
+        { "rate": 0.22, "upTo": 105700 },
+        { "rate": 0.24, "upTo": 201775 },
+        { "rate": 0.32, "upTo": 256200 },
+        { "rate": 0.35, "upTo": 640600 },
+        { "rate": 0.37, "upTo": null }
+      ]
+    },
+    "standardDeduction": {
+      "single": 16100,
+      "marriedJoint": 32200,
+      "marriedSeparate": 16100,
+      "headOfHousehold": 24150
+    }
+  },
+  "fica": {
+    "socialSecurityRate": 0.062,
+    "socialSecurityWageBase": 184500,
+    "medicareRate": 0.0145,
+    "additionalMedicareRate": 0.009,
+    "additionalMedicareThreshold": {
+      "single": 200000,
+      "marriedJoint": 250000,
+      "marriedSeparate": 125000,
+      "headOfHousehold": 200000
+    }
+  },
+  "states": [
+    { "code": "AL", "name": "Alabama", "type": "flat", "rate": 0.05, "overtimeExempt": false },
+    { "code": "AK", "name": "Alaska", "type": "none", "rate": 0 },
+    { "code": "AZ", "name": "Arizona", "type": "flat", "rate": 0.025 },
+    { "code": "AR", "name": "Arkansas", "type": "flat", "rate": 0.039, "overtimeExempt": true, "note": "Arkansas excludes overtime pay from state income tax under Act 159 of 2025" },
+    { "code": "CA", "name": "California", "type": "supplemental", "rate": 0.1023, "note": "California's official supplemental wage rate (12.8% on payments over $1M)" },
+    { "code": "CO", "name": "Colorado", "type": "flat", "rate": 0.044 },
+    { "code": "CT", "name": "Connecticut", "type": "aggregate", "rate": 0, "note": "Connecticut has an income tax but no flat supplemental rate — employers must use the aggregate method for bonuses" },
+    { "code": "DE", "name": "Delaware", "type": "flat", "rate": 0.066 },
+    { "code": "DC", "name": "District of Columbia", "type": "flat", "rate": 0.1075 },
+    { "code": "FL", "name": "Florida", "type": "none", "rate": 0 },
+    { "code": "GA", "name": "Georgia", "type": "flat", "rate": 0.0519 },
+    { "code": "HI", "name": "Hawaii", "type": "flat", "rate": 0.11 },
+    { "code": "ID", "name": "Idaho", "type": "flat", "rate": 0.05695 },
+    { "code": "IL", "name": "Illinois", "type": "flat", "rate": 0.0495 },
+    { "code": "IN", "name": "Indiana", "type": "flat", "rate": 0.03 },
+    { "code": "IA", "name": "Iowa", "type": "flat", "rate": 0.038 },
+    { "code": "KS", "name": "Kansas", "type": "flat", "rate": 0.052 },
+    { "code": "KY", "name": "Kentucky", "type": "flat", "rate": 0.04 },
+    { "code": "LA", "name": "Louisiana", "type": "flat", "rate": 0.03 },
+    { "code": "ME", "name": "Maine", "type": "flat", "rate": 0.0715 },
+    { "code": "MD", "name": "Maryland", "type": "flat", "rate": 0.0575, "note": "Local county taxes in Maryland are additional and not included" },
+    { "code": "MA", "name": "Massachusetts", "type": "flat", "rate": 0.05 },
+    { "code": "MI", "name": "Michigan", "type": "flat", "rate": 0.0425 },
+    { "code": "MN", "name": "Minnesota", "type": "supplemental", "rate": 0.0625, "note": "Minnesota's official supplemental withholding rate" },
+    { "code": "MS", "name": "Mississippi", "type": "flat", "rate": 0.044 },
+    { "code": "MO", "name": "Missouri", "type": "flat", "rate": 0.047 },
+    { "code": "MT", "name": "Montana", "type": "flat", "rate": 0.059 },
+    { "code": "NE", "name": "Nebraska", "type": "flat", "rate": 0.052 },
+    { "code": "NV", "name": "Nevada", "type": "none", "rate": 0 },
+    { "code": "NH", "name": "New Hampshire", "type": "none", "rate": 0 },
+    { "code": "NJ", "name": "New Jersey", "type": "flat", "rate": 0.1075 },
+    { "code": "NM", "name": "New Mexico", "type": "flat", "rate": 0.059 },
+    { "code": "NY", "name": "New York", "type": "flat", "rate": 0.109, "note": "New York requires the aggregate method for bonus pay; top rate shown" },
+    { "code": "NC", "name": "North Carolina", "type": "flat", "rate": 0.0399 },
+    { "code": "ND", "name": "North Dakota", "type": "flat", "rate": 0.0151 },
+    { "code": "OH", "name": "Ohio", "type": "flat", "rate": 0.035 },
+    { "code": "OK", "name": "Oklahoma", "type": "flat", "rate": 0.0475 },
+    { "code": "OR", "name": "Oregon", "type": "supplemental", "rate": 0.08, "note": "Oregon's official 8% supplemental withholding rate" },
+    { "code": "PA", "name": "Pennsylvania", "type": "flat", "rate": 0.0307 },
+    { "code": "RI", "name": "Rhode Island", "type": "flat", "rate": 0.0599 },
+    { "code": "SC", "name": "South Carolina", "type": "flat", "rate": 0.063 },
+    { "code": "SD", "name": "South Dakota", "type": "none", "rate": 0 },
+    { "code": "TN", "name": "Tennessee", "type": "none", "rate": 0 },
+    { "code": "TX", "name": "Texas", "type": "none", "rate": 0 },
+    { "code": "UT", "name": "Utah", "type": "flat", "rate": 0.0455 },
+    { "code": "VT", "name": "Vermont", "type": "flat", "rate": 0.0875 },
+    { "code": "VA", "name": "Virginia", "type": "flat", "rate": 0.0575 },
+    { "code": "WA", "name": "Washington", "type": "none", "rate": 0 },
+    { "code": "WV", "name": "West Virginia", "type": "flat", "rate": 0.0492 },
+    { "code": "WI", "name": "Wisconsin", "type": "flat", "rate": 0.0765 },
+    { "code": "WY", "name": "Wyoming", "type": "none", "rate": 0 }
+  ],
+  "payPeriodsPerYear": {
+    "weekly": 52,
+    "biweekly": 26,
+    "semimonthly": 24,
+    "monthly": 12
+  }
+}
