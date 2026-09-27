@@ -84,7 +84,7 @@ export function OvertimeCalculator() {
   return (
     <div className="grid gap-6 lg:grid-cols-[380px_1fr]">
       {/* Inputs */}
-      <Card className="h-fit shadow-sm">
+      <Card className="h-fit min-w-0 shadow-sm">
         <CardHeader className="pb-4">
           <CardTitle className="flex items-center gap-2 text-base">
             <Clock3 className="size-4 text-primary" />
@@ -203,8 +203,8 @@ export function OvertimeCalculator() {
       </Card>
 
       {/* Results */}
-      <div className="space-y-6">
-        <Card className="overflow-hidden shadow-md">
+      <div className="min-w-0 space-y-6">
+        <Card className="min-w-0 overflow-hidden shadow-md">
           <div className="bg-primary px-6 py-8 text-primary-foreground sm:px-8">
             <p className="text-sm font-medium text-primary-foreground/80">
               Estimated net overtime pay
@@ -237,13 +237,13 @@ export function OvertimeCalculator() {
             <Table>
               <TableHeader>
                 <TableRow>
-                  <TableHead>Per paycheck</TableHead>
+                  <TableHead className="whitespace-normal">Per paycheck</TableHead>
                   <TableHead className="text-right">Amount</TableHead>
                 </TableRow>
               </TableHeader>
               <TableBody>
                 <TableRow>
-                  <TableCell>
+                  <TableCell className="whitespace-normal">
                     <p className="font-medium">Regular pay</p>
                     <p className="text-xs text-muted-foreground">
                       {regHours || 0} hrs × {fmtUSD(parseAmount(rate) || 0)}/hr
@@ -254,7 +254,7 @@ export function OvertimeCalculator() {
                   </TableCell>
                 </TableRow>
                 <TableRow>
-                  <TableCell>
+                  <TableCell className="whitespace-normal">
                     <p className="font-medium">Overtime pay</p>
                     <p className="text-xs text-muted-foreground">
                       {otHours || 0} hrs × {fmtUSD(result.overtimeHourlyRate)}/hr
@@ -266,14 +266,14 @@ export function OvertimeCalculator() {
                   </TableCell>
                 </TableRow>
                 <TableRow>
-                  <TableCell className="font-medium">Gross paycheck</TableCell>
+                  <TableCell className="whitespace-normal font-medium">Gross paycheck</TableCell>
                   <TableCell className="text-right font-medium tabular-nums">
                     {fmtUSD(result.periodGross)}
                   </TableCell>
                 </TableRow>
                 {otRows.map((r) => (
                   <TableRow key={r.label}>
-                    <TableCell>
+                    <TableCell className="whitespace-normal">
                       <p className="font-medium">Tax on overtime: {r.label.toLowerCase()}</p>
                       {r.note ? <p className="text-xs text-muted-foreground">{r.note}</p> : null}
                     </TableCell>
@@ -281,13 +281,17 @@ export function OvertimeCalculator() {
                   </TableRow>
                 ))}
                 <TableRow>
-                  <TableCell className="font-semibold">Total tax on overtime</TableCell>
+                  <TableCell className="whitespace-normal font-semibold">
+                    Total tax on overtime
+                  </TableCell>
                   <TableCell className="text-right font-semibold tabular-nums">
                     −{fmtUSD(result.totalTax)}
                   </TableCell>
                 </TableRow>
                 <TableRow>
-                  <TableCell className="font-semibold text-primary">Net overtime pay</TableCell>
+                  <TableCell className="whitespace-normal font-semibold text-primary">
+                    Net overtime pay
+                  </TableCell>
                   <TableCell className="text-right text-base font-semibold tabular-nums text-primary">
                     {fmtUSD(result.netOvertime)}
                   </TableCell>
@@ -297,7 +301,7 @@ export function OvertimeCalculator() {
           </CardContent>
         </Card>
 
-        <Card className="shadow-sm">
+        <Card className="min-w-0 shadow-sm">
           <CardHeader className="pb-3">
             <CardTitle className="text-base">How overtime is taxed</CardTitle>
           </CardHeader>

@@ -117,7 +117,7 @@ function MethodResultCard({
       type="button"
       onClick={onSelect}
       aria-pressed={selected}
-      className={`w-full rounded-xl border p-4 text-left transition-all ${
+      className={`w-full min-w-0 rounded-xl border p-4 text-left transition-all ${
         selected
           ? "border-primary/50 bg-primary/5 ring-1 ring-primary/30"
           : "border-border/70 bg-card hover:border-primary/30"
@@ -165,14 +165,14 @@ function BreakdownTable({
     <Table>
       <TableHeader>
         <TableRow>
-          <TableHead>Withholding</TableHead>
+          <TableHead className="whitespace-normal">Withholding</TableHead>
           <TableHead className="text-right">Amount</TableHead>
         </TableRow>
       </TableHeader>
       <TableBody>
         {rows.map((r) => (
           <TableRow key={r.label}>
-            <TableCell>
+            <TableCell className="whitespace-normal">
               <p className="font-medium">{r.label}</p>
               {r.note ? <p className="text-xs text-muted-foreground">{r.note}</p> : null}
             </TableCell>
@@ -180,25 +180,29 @@ function BreakdownTable({
           </TableRow>
         ))}
         <TableRow>
-          <TableCell className="font-semibold">Total withheld</TableCell>
+          <TableCell className="whitespace-normal font-semibold">Total withheld</TableCell>
           <TableCell className="text-right font-semibold tabular-nums">
             −{fmtUSD(result.totalTax)}
           </TableCell>
         </TableRow>
         <TableRow>
-          <TableCell className="font-semibold text-primary">Your net bonus</TableCell>
+          <TableCell className="whitespace-normal font-semibold text-primary">
+            Your net bonus
+          </TableCell>
           <TableCell className="text-right text-base font-semibold tabular-nums text-primary">
             {fmtUSD(result.netAmount)}
           </TableCell>
         </TableRow>
         <TableRow>
-          <TableCell className="text-muted-foreground">Effective tax rate</TableCell>
+          <TableCell className="whitespace-normal text-muted-foreground">
+            Effective tax rate
+          </TableCell>
           <TableCell className="text-right tabular-nums text-muted-foreground">
             {fmtPct(result.effectiveRate)}
           </TableCell>
         </TableRow>
         <TableRow>
-          <TableCell className="text-muted-foreground">Take-home share</TableCell>
+          <TableCell className="whitespace-normal text-muted-foreground">Take-home share</TableCell>
           <TableCell className="text-right tabular-nums text-muted-foreground">
             {fmtUSD(result.netAmount)} of {fmtUSD(bonus)}
           </TableCell>
@@ -235,7 +239,7 @@ export function BonusCalculator() {
   return (
     <div className="grid gap-6 lg:grid-cols-[380px_1fr]">
       {/* Inputs */}
-      <Card className="h-fit shadow-sm">
+      <Card className="h-fit min-w-0 shadow-sm">
         <CardHeader className="pb-4">
           <CardTitle className="flex items-center gap-2 text-base">
             <Percent className="size-4 text-primary" />
@@ -292,8 +296,8 @@ export function BonusCalculator() {
       </Card>
 
       {/* Results */}
-      <div className="space-y-6">
-        <Card className="overflow-hidden shadow-md">
+      <div className="min-w-0 space-y-6">
+        <Card className="min-w-0 overflow-hidden shadow-md">
           <div className="bg-primary px-6 py-8 text-primary-foreground sm:px-8">
             <p className="text-sm font-medium text-primary-foreground/80">
               Estimated net bonus
@@ -338,7 +342,7 @@ export function BonusCalculator() {
         </Card>
 
         {/* Method comparison */}
-        <Card className="shadow-sm">
+        <Card className="min-w-0 shadow-sm">
           <CardHeader className="pb-3">
             <CardTitle className="text-base">Flat vs. aggregate method comparison</CardTitle>
             <p className="text-sm text-muted-foreground">
