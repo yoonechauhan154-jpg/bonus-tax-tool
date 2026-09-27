@@ -1,40 +1,55 @@
 import { Link, useLocation } from "react-router";
-import { Calculator, Clock3 } from "lucide-react";
+import { BookOpen, Calculator, Clock3 } from "lucide-react";
 
 const NAV_LINKS = [
-  { to: "/", label: "Bonus", icon: Calculator },
-  { to: "/overtime-tax-calculator", label: "Overtime", icon: Clock3 },
+  { to: "/", label: "Bonus", footer: "Bonus Tax Calculator", icon: Calculator },
+  {
+    to: "/overtime-tax-calculator",
+    label: "Overtime",
+    footer: "Overtime Tax Calculator",
+    icon: Clock3,
+  },
+  { to: "/blog", label: "Blog", footer: "Blog — 40 tax guides", icon: BookOpen },
 ];
+
+/** "/" only matches exactly; the other routes stay active on their children. */
+function isActive(pathname: string, to: string): boolean {
+  if (to === "/") return pathname === "/";
+  return pathname === to || pathname.startsWith(`${to}/`);
+}
 
 export function SiteHeader() {
   const { pathname } = useLocation();
   return (
     <header className="sticky top-0 z-40 border-b border-border/60 bg-background/80 backdrop-blur-md">
       <div className="mx-auto flex h-14 max-w-6xl items-center justify-between px-4 sm:px-6">
-        <Link to="/" className="flex items-center gap-2 font-semibold tracking-tight">
-          <span className="flex size-7 items-center justify-center rounded-lg bg-primary text-primary-foreground text-xs font-bold">
+        <Link
+          to="/"
+          className="flex min-w-0 items-center gap-2 font-semibold tracking-tight"
+        >
+          <span className="flex size-7 shrink-0 items-center justify-center rounded-lg bg-primary text-primary-foreground text-xs font-bold">
             %
           </span>
-          BonusTaxCalculator
-          <span className="hidden rounded-full bg-muted px-2 py-0.5 text-[10px] font-medium text-muted-foreground sm:inline">
+          <span className="truncate">BonusTaxCalculator</span>
+          <span className="hidden shrink-0 rounded-full bg-muted px-2 py-0.5 text-[10px] font-medium text-muted-foreground sm:inline">
             2026
           </span>
         </Link>
-        <nav className="flex items-center gap-1 sm:gap-2" aria-label="Primary">
+        <nav className="flex shrink-0 items-center gap-0.5 sm:gap-2" aria-label="Primary">
           {NAV_LINKS.map((l) => {
-            const active = pathname === l.to;
+            const active = isActive(pathname, l.to);
             return (
               <Link
                 key={l.to}
                 to={l.to}
                 aria-current={active ? "page" : undefined}
-                className={`flex items-center gap-1.5 rounded-md px-2.5 py-1.5 text-xs font-medium transition-colors sm:text-sm ${
+                className={`flex items-center gap-1.5 rounded-md px-2 py-1.5 text-xs font-medium transition-colors sm:px-2.5 sm:text-sm ${
                   active
                     ? "bg-primary/10 text-primary"
                     : "text-muted-foreground hover:bg-muted hover:text-foreground"
                 }`}
               >
-                <l.icon className="size-3.5" />
+                <l.icon className="hidden size-3.5 sm:block" />
                 {l.label}
               </Link>
             );
@@ -69,7 +84,7 @@ export function SiteFooter() {
                     to={l.to}
                     className="text-muted-foreground underline-offset-4 transition-colors hover:text-foreground hover:underline"
                   >
-                    {l.label}
+                    {l.footer}
                   </Link>
                 </li>
               ))}

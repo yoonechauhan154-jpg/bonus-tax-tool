@@ -9,6 +9,8 @@ const Landing = lazy(() => import("./pages/Landing.tsx"));
 const OvertimeTaxCalculatorPage = lazy(
   () => import("./pages/OvertimeTaxCalculator.tsx"),
 );
+const BlogIndex = lazy(() => import("./pages/BlogIndex.tsx"));
+const BlogPost = lazy(() => import("./pages/BlogPost.tsx"));
 const NotFound = lazy(() => import("./pages/NotFound.tsx"));
 
 // Simple loading fallback for route transitions
@@ -69,6 +71,8 @@ createRoot(document.getElementById("root")!).render(
               path="/overtime-tax-calculator"
               element={<OvertimeTaxCalculatorPage />}
             />
+            <Route path="/blog" element={<BlogIndex />} />
+            <Route path="/blog/:slug" element={<BlogPost />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </Suspense>

@@ -117,4 +117,4 @@ The deduction is federal. Most states still tax overtime normally; Arkansas excl
 
 ---
 
-*Related reading: [Is Overtime Pay Taxed Higher Than Regular Pay?](/blog/is-overtime-taxed-higher-than-regular-pay) covers the withholding mechanics, and [FLSA Overtime Rules Explained](/blog/flsa-overtime-rules) covers who qualifies for overtime in the first place. Model your overtime in the free [Overtime Tax Calculator](/overtime-tax-calculator).*
+*Related reading: [Is Overtime Pay Taxed Higher Than Regular Pay?](/blog/is-overtime-taxed-higher-than-regular-pay) covers the withholding mechanics, and [FLSA Overtime Rules Explained](/blog/flsa-overtime-rules-explained) covers who qualifies for overtime in the first place. Model your overtime in the free [Overtime Tax Calculator](/overtime-tax-calculator).*

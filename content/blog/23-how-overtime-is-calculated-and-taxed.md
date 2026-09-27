@@ -134,4 +134,4 @@ It doesn't — withholding runs exactly as before. The premium deduction (up to 
 
 ---
 
-*Related reading: [FLSA Overtime Rules Explained](/blog/flsa-overtime-rules) covers who qualifies for overtime, and [How to Calculate Your Overtime Paycheck After Taxes](/blog/calculate-overtime-paycheck-after-taxes) focuses on the net-pay math. Model your hours in the free [Overtime Tax Calculator](/overtime-tax-calculator).*
+*Related reading: [FLSA Overtime Rules Explained](/blog/flsa-overtime-rules-explained) covers who qualifies for overtime, and [How to Calculate Your Overtime Paycheck After Taxes](/blog/calculate-overtime-paycheck-after-taxes) focuses on the net-pay math. Model your hours in the free [Overtime Tax Calculator](/overtime-tax-calculator).*
