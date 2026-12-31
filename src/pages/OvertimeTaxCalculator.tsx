@@ -54,8 +54,8 @@ export default function OvertimeTaxCalculatorPage() {
       <SiteHeader />
 
       <main className="flex-1">
-        <section className="border-b border-border/60 bg-muted/30">
-          <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
+        <section className="hero-ledger border-b border-border/60 bg-muted/20">
+          <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-14">
             <div className="mx-auto max-w-3xl text-center">
               <div className="mb-4 inline-flex items-center gap-1.5 rounded-full border border-border/70 bg-background px-3 py-1 text-xs font-medium text-muted-foreground">
                 <Clock3 className="size-3 text-primary" />
@@ -71,7 +71,7 @@ export default function OvertimeTaxCalculatorPage() {
               </p>
             </div>
 
-            <div className="mt-10">
+            <div className="mt-8">
               <OvertimeCalculator />
             </div>
           </div>

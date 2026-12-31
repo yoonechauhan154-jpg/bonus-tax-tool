@@ -152,7 +152,7 @@ function pageHtml(shell, { title, description, path, type = "website", schema = 
   const head = [
     `<link rel="canonical" href="${url}" />`,
     `<meta property="og:url" content="${url}" />`,
-    `<meta name="twitter:card" content="summary" />`,
+    `<meta name="twitter:card" content="summary_large_image" />`,
     `<meta name="twitter:title" content="${esc(title)}" />`,
     `<meta name="twitter:description" content="${esc(description)}" />`,
     ...(noindex ? [`<meta name="robots" content="noindex" />`] : []),

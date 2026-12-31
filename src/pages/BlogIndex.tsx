@@ -42,7 +42,7 @@ export default function BlogIndex() {
       <SiteHeader />
 
       <main className="flex-1">
-        <section className="border-b border-border/60 bg-muted/30">
+        <section className="hero-ledger border-b border-border/60 bg-muted/20">
           <div className="mx-auto max-w-4xl px-4 py-10 sm:px-6 sm:py-14">
             <div className="mx-auto max-w-2xl text-center">
               <div className="mb-4 inline-flex items-center gap-1.5 rounded-full border border-border/70 bg-background px-3 py-1 text-xs font-medium text-muted-foreground">

@@ -9,7 +9,7 @@
     "predev": "npm run blog:index && npm run blog:check",
     "dev": "vite",
     "prebuild": "npm run blog:index && npm run blog:check",
-    "build": "tsc -b && vite build && node scripts/prerender.mjs",
+    "build": "tsc -b && vite build && node scripts/brand-assets.mjs && node scripts/prerender.mjs",
     "lint": "eslint .",
     "format": "prettier --write .",
     "preview": "vite preview",

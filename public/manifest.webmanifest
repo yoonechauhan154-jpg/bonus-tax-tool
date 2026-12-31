@@ -1,12 +1,22 @@
 {
-  "name": "Bonus Tax Calculator — Federal, State & FICA Tools",
+  "name": "Bonus Tax Calculator \u2014 Federal, State & FICA Tools",
   "short_name": "BonusTaxCalc",
   "description": "Free 2026 bonus and overtime tax calculators. See your net take-home after federal withholding, FICA, and state income tax for all 50 states and DC.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#4f46e5",
+  "background_color": "#fbfaf7",
+  "theme_color": "#0e3a2d",
   "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
     {
       "src": "/logo.svg",
       "sizes": "any",

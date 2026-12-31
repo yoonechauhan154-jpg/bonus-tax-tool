@@ -60,8 +60,8 @@ export default function Landing() {
 
       <main className="flex-1">
         {/* Hero + calculator */}
-        <section className="border-b border-border/60 bg-muted/30">
-          <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
+        <section className="hero-ledger border-b border-border/60 bg-muted/20">
+          <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-14">
             <div className="mx-auto max-w-3xl text-center">
               <div className="mb-4 inline-flex items-center gap-1.5 rounded-full border border-border/70 bg-background px-3 py-1 text-xs font-medium text-muted-foreground">
                 <Zap className="size-3 text-primary" />
@@ -77,7 +77,7 @@ export default function Landing() {
               </p>
             </div>
 
-            <div className="mt-10">
+            <div className="mt-8">
               <BonusCalculator />
             </div>
           </div>
@@ -103,7 +103,7 @@ export default function Landing() {
                 body: "Results update as you type. Everything runs in your browser — no sign-up, no data leaves your device.",
               },
             ].map((f) => (
-              <div key={f.title} className="rounded-xl border border-border/70 bg-card p-5">
+              <div key={f.title} className="card-premium rounded-2xl border border-border/70 bg-card p-5 transition-transform duration-200 hover:-translate-y-0.5 motion-reduce:transform-none">
                 <f.icon className="size-5 text-primary" />
                 <h2 className="mt-3 text-sm font-semibold">{f.title}</h2>
                 <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{f.body}</p>

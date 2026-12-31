@@ -48,7 +48,9 @@ export function setPageMeta({ title, description, path }: PageMeta) {
   upsertMeta("property", "og:description", description);
   upsertMeta("property", "og:url", `${SITE_URL}${path}`);
   upsertMeta("property", "og:type", "website");
-  upsertLink("og:image", "/logo.svg");
+  upsertMeta("property", "og:image", `${SITE_URL}/og-image.png`);
+  upsertMeta("name", "twitter:card", "summary_large_image");
+  upsertMeta("name", "twitter:image", `${SITE_URL}/twitter-image.png`);
 }
 
 export { SITE_URL };

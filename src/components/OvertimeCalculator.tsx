@@ -84,7 +84,7 @@ export function OvertimeCalculator() {
   return (
     <div className="grid gap-6 lg:grid-cols-[380px_1fr]">
       {/* Inputs */}
-      <Card className="h-fit min-w-0 shadow-sm">
+      <Card className="card-premium h-fit min-w-0 border-border/70">
         <CardHeader className="pb-4">
           <CardTitle className="flex items-center gap-2 text-base">
             <Clock3 className="size-4 text-primary" />
@@ -204,8 +204,8 @@ export function OvertimeCalculator() {
 
       {/* Results */}
       <div className="min-w-0 space-y-6">
-        <Card className="min-w-0 overflow-hidden shadow-md">
-          <div className="bg-primary px-6 py-8 text-primary-foreground sm:px-8">
+        <Card className="card-premium min-w-0 overflow-hidden border-border/70">
+          <div className="result-panel px-6 py-8 text-primary-foreground sm:px-8">
             <p className="text-sm font-medium text-primary-foreground/80">
               Estimated net overtime pay
               <span className="mx-1.5 rounded-full bg-primary-foreground/15 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide">
@@ -301,7 +301,7 @@ export function OvertimeCalculator() {
           </CardContent>
         </Card>
 
-        <Card className="min-w-0 shadow-sm">
+        <Card className="card-premium min-w-0 border-border/70">
           <CardHeader className="pb-3">
             <CardTitle className="text-base">How overtime is taxed</CardTitle>
           </CardHeader>
