@@ -1,12 +1,12 @@
 ---
-title: "Pennsylvania Bonus Tax: Local Taxes You're Forgetting to Calculate"
+title: "Pennsylvania Bonus Tax: Local Taxes to Calculate"
 description: "Pennsylvania's flat 3.07% looks low — until Local Services Tax, municipal EIT, and Philadelphia's wage tax stack on top. See the full PA bonus picture."
 slug: pennsylvania-bonus-tax-local-taxes
 published: true
 order: 16
 ---
 
-# Pennsylvania Bonus Tax: Local Taxes You're Forgetting to Calculate
+# Pennsylvania Bonus Tax: Local Taxes to Calculate
 
 Pennsylvania advertises one of the lowest state income tax rates in the country: a flat **3.07%** on all wages. On bonuses, that looks like a bargain — until the local layer appears.
 

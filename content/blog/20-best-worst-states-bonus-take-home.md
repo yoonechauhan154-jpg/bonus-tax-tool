@@ -1,12 +1,12 @@
 ---
-title: "Bonus Tax Comparison: Best and Worst States for Bonus Take-Home Pay"
-description: "A $10,000 bonus keeps $7,035 in Texas and $5,557 for a NYC resident — a $1,478 spread. See the full state ranking and the five rules behind every state's bonus tax."
+title: "Best and Worst States for Bonus Take-Home Pay 2026"
+description: "A $10,000 bonus keeps $7,035 in Texas and $5,557 for a NYC resident — a $1,478 spread. See the full state ranking and the five rules behind every state's."
 slug: best-worst-states-bonus-take-home
 published: true
 order: 20
 ---
 
-# Bonus Tax Comparison: Best and Worst States for Bonus Take-Home Pay
+# Best and Worst States for Bonus Take-Home Pay 2026
 
 Geography decides how much of your bonus survives. Same federal rules everywhere — 22% flat withholding, full FICA — but the state layer varies from **$0 to over 11%**, and a few cities stack another 3–4% on top.
 

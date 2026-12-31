@@ -1,6 +1,6 @@
 ---
 title: "2026 Federal Tax Brackets Explained: What They Mean for You"
-description: "The 2026 brackets, standard deduction, and what changed under the One Big Beautiful Bill — with worked examples for every filing status and what each bracket means for your paycheck."
+description: "The 2026 brackets, standard deduction, and what changed under the One Big Beautiful Bill — with worked examples for every filing status and what each."
 slug: 2026-federal-tax-brackets
 published: true
 order: 38

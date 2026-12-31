@@ -1,12 +1,12 @@
 ---
-title: "California Bonus Tax Calculator Guide: Why Your Bonus Is Taxed at 10.23%"
+title: "California Bonus Tax 2026: Why It's Taxed at 10.23%"
 description: "California withholds a mandatory 10.23% supplemental rate on every bonus, plus 1.3% SDI with no wage cap. See the full math and what you actually keep."
 slug: california-bonus-tax-guide
 published: true
 order: 11
 ---
 
-# California Bonus Tax Calculator Guide: Why Your Bonus Is Taxed at 10.23%
+# California Bonus Tax 2026: Why It's Taxed at 10.23%
 
 California takes a bigger bite out of bonuses than almost any other state — and unlike most states, its employers don't get to choose. The state's 10.23% supplemental withholding rate is **mandatory** on separately paid bonuses, and it stacks on top of the federal 22% and full FICA.
 

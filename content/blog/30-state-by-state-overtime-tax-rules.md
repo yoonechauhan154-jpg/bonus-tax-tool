@@ -1,6 +1,6 @@
 ---
 title: "State-by-State Overtime Tax Rules: What You Need to Know"
-description: "Every state taxes overtime as wages — except Arkansas, which exempts the premium. See the full state landscape: no-tax states, supplemental rates, local layers, and rate quirks."
+description: "Every state taxes overtime as wages — except Arkansas, which exempts the premium. See the full state landscape: no-tax states, supplemental rates, local."
 slug: state-overtime-tax-rules
 published: true
 order: 30

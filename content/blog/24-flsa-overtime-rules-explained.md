@@ -1,12 +1,12 @@
 ---
-title: "FLSA Overtime Rules Explained: Who Qualifies for Time-and-a-Half"
-description: "The FLSA requires 1.5× pay past 40 hours — but only for nonexempt employees. See the exemption tests, the $684 salary threshold, and the misclassification traps."
+title: "FLSA Overtime Rules: Who Gets Time-and-a-Half?"
+description: "The FLSA requires 1.5× pay past 40 hours — but only for nonexempt employees. See the exemption tests, the $684 salary threshold, and the misclassification."
 slug: flsa-overtime-rules-explained
 published: true
 order: 24
 ---
 
-# FLSA Overtime Rules Explained: Who Qualifies for Time-and-a-Half
+# FLSA Overtime Rules: Who Gets Time-and-a-Half?
 
 The Fair Labor Standards Act is nearly 90 years old, and its core promise is unchanged: covered employees earn at least **1.5× their regular rate for every hour worked beyond 40 in a workweek**. Who gets that promise, though, trips up millions of workers and a surprising number of employers — because the answer depends on exemption tests that mix job duties, pay structure, and salary levels.
 

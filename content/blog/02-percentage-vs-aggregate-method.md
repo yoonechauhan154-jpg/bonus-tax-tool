@@ -1,12 +1,12 @@
 ---
-title: "Percentage Method vs Aggregate Method: Which Saves You More Tax on Your Bonus?"
-description: "The 22% flat rate and the aggregate method withhold very different amounts from the same bonus. See when each one wins, with worked examples and a comparison table."
+title: "Percentage vs Aggregate Method: Which Saves More Tax?"
+description: "The 22% flat rate and the aggregate method withhold very different amounts from the same bonus. See when each one wins, with worked examples and a."
 slug: percentage-vs-aggregate-method
 published: true
 order: 2
 ---
 
-# Percentage Method vs Aggregate Method: Which Saves You More Tax on Your Bonus?
+# Percentage vs Aggregate Method: Which Saves More Tax?
 
 Your employer can withhold federal income tax from your bonus in two ways, and the choice is theirs, not yours. The two methods can differ by hundreds of dollars on the same bonus — which is confusing until you see the math side by side.
 

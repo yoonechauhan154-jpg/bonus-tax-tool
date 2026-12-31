@@ -1,6 +1,6 @@
 ---
 title: "Standard Deduction 2026: How It Affects Your Take-Home Pay"
-description: "The 2026 standard deduction is $16,100 single, $32,200 joint, $24,150 HoH — plus new senior deductions. See how it interacts with your paycheck, bonuses, and the itemize-or-not decision."
+description: "The 2026 standard deduction is $16,100 single, $32,200 joint, $24,150 HoH — plus new senior deductions. See how it interacts with your paycheck, bonuses."
 slug: standard-deduction-2026
 published: true
 order: 40

@@ -1,12 +1,12 @@
 ---
-title: "Understanding Your Paycheck: A Complete Breakdown of Every Deduction"
+title: "Understanding Your Paycheck: Every Deduction Explained"
 description: "Gross pay, pre-tax deductions, FICA, withholding, and net pay — see every line on your pay stub explained, with a worked example and the errors worth catching."
 slug: paycheck-deductions-explained
 published: true
 order: 31
 ---
 
-# Understanding Your Paycheck: A Complete Breakdown of Every Deduction
+# Understanding Your Paycheck: Every Deduction Explained
 
 Your pay stub tells a story in three acts: **gross pay** (what you earned), **deductions** (what came out), and **net pay** (what landed). Most employees read only the last line — which is why payroll errors, surprise withholdings, and optimization opportunities go unnoticed for years.
 

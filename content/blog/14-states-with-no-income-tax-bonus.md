@@ -1,12 +1,12 @@
 ---
-title: "Bonus Tax in States With No Income Tax: Full List and Guide (2026)"
+title: "Bonus Tax in No-Income-Tax States: 2026 List"
 description: "Nine states take $0 from your bonus. See the full 2026 list, the exact federal stack you still pay, and how no-tax states compare on a real $10,000 bonus."
 slug: states-with-no-income-tax-bonus
 published: true
 order: 14
 ---
 
-# Bonus Tax in States With No Income Tax: Full List and Guide (2026)
+# Bonus Tax in No-Income-Tax States: 2026 List
 
 Live in the right state, and your bonus skips state withholding entirely. Nine states levy **no wage income tax**, which means the only layers on your bonus are federal — and the math is the cleanest in the country.
 

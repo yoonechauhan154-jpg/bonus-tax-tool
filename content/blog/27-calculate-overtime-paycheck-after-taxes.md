@@ -1,6 +1,6 @@
 ---
 title: "How to Calculate Your Overtime Paycheck After Taxes"
-description: "A 6-step method to compute your net overtime pay: gross at 1.5×, withholding method, FICA cap, state tax, and the filing-season deduction. Includes a worked example."
+description: "A 6-step method to compute your net overtime pay: gross at 1.5×, withholding method, FICA cap, state tax, and the filing-season deduction. Includes a worked."
 slug: calculate-overtime-paycheck-after-taxes
 published: true
 order: 27

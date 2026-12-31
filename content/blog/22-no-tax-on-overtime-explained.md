@@ -1,6 +1,6 @@
 ---
-title: "\u201CNo Tax on Overtime\u201D Explained: What\u2019s Actually True in 2026"
-description: "Overtime isn't tax-free — but the One Big Beautiful Bill deducts the overtime premium up to $12,500 for 2025–2028. Here's exactly what qualifies and what still gets taxed."
+title: "No Tax on Overtime Explained: The Truth in 2026"
+description: "Overtime isn't tax-free — but the One Big Beautiful Bill deducts the overtime premium up to $12,500 for 2025–2028."
 slug: no-tax-on-overtime-explained
 published: true
 order: 22

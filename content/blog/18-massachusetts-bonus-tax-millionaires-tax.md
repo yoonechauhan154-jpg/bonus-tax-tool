@@ -1,12 +1,12 @@
 ---
-title: "Massachusetts Bonus Tax: Millionaire's Tax Impact on Large Bonuses"
+title: "Massachusetts Bonus Tax and the Millionaire's Tax"
 description: "Massachusetts withholds 5% on bonuses — and adds a 4% surtax once your income crosses $1 million. See how the Fair Share tax hits big bonus years."
 slug: massachusetts-bonus-tax-millionaires-tax
 published: true
 order: 18
 ---
 
-# Massachusetts Bonus Tax: Millionaire's Tax Impact on Large Bonuses
+# Massachusetts Bonus Tax and the Millionaire's Tax
 
 Massachusetts keeps bonus withholding simple for almost everyone: a flat **5%** state rate on every dollar. But the state's **Fair Share Amendment** — the "millionaire's tax" — changes the math dramatically for one group: employees whose total income crosses **$1 million** in a year.
 

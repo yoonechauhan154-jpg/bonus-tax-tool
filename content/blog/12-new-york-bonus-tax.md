@@ -1,6 +1,6 @@
 ---
 title: "New York Bonus Tax: What Employees Need to Know in 2026"
-description: "New York withholds up to ~11% on bonuses — among the highest rates in the country. See how NYC residency, Yonkers tax, and the aggregate method change your take-home."
+description: "New York withholds up to ~11% on bonuses — among the highest rates in the country. See how NYC residency, Yonkers tax, and the aggregate method change your."
 slug: new-york-bonus-tax
 published: true
 order: 12

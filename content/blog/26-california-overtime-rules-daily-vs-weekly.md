@@ -1,12 +1,12 @@
 ---
-title: "California Overtime Rules: Daily vs Weekly Overtime Explained"
+title: "California Overtime Rules: Daily vs Weekly Pay"
 description: "California requires overtime after 8 hours a day — not just 40 a week — plus double time after 12. See the full rules, a worked example, and the tax picture."
 slug: california-overtime-rules-daily-vs-weekly
 published: true
 order: 26
 ---
 
-# California Overtime Rules: Daily vs Weekly Overtime Explained
+# California Overtime Rules: Daily vs Weekly Pay
 
 California runs the most employee-protective overtime system in the country. Where federal law only counts weekly hours, California counts **both**: overtime after **8 hours in a day**, double time after **12**, and premium pay on the **seventh consecutive workday**. The rules generate pay-stub combinations no other state produces — and they change what your extra hours are actually worth.
 

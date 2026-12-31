@@ -1,12 +1,12 @@
 ---
-title: "How to Adjust Your W-4 to Avoid Overpaying Taxes on Bonuses"
-description: "The W-4 can't change how bonuses withhold — but it can rebalance your whole year so bonus overwithholding stops funding a giant refund. Step-by-step adjustment guide."
+title: "Adjust Your W-4 to Avoid Overpaying Bonus Tax"
+description: "The W-4 can't change how bonuses withhold — but it can rebalance your whole year so bonus overwithholding stops funding a giant refund. Step-by-step."
 slug: adjust-w4-bonus-withholding
 published: true
 order: 39
 ---
 
-# How to Adjust Your W-4 to Avoid Overpaying Taxes on Bonuses
+# Adjust Your W-4 to Avoid Overpaying Bonus Tax
 
 Here's the frustrating truth first: **no W-4 setting changes the 22% flat rate your bonus withholds.** The supplemental rate is federal law, and your employer applies it to the bonus check no matter what your form says.
 

@@ -1,12 +1,12 @@
 ---
-title: "Overtime Tax Withholding: Why Your Extra Hours Feel Taxed More"
-description: "Withholding on overtime checks runs 30–40% while your true rate sits far lower. See the annualization math, the supplemental rate, and how to rebalance your W-4."
+title: "Overtime Tax Withholding: Why It Feels Taxed More"
+description: "Withholding on overtime checks runs 30–40% while your true rate sits far lower. See the annualization math, the supplemental rate, and how to rebalance your."
 slug: overtime-withholding-explained
 published: true
 order: 29
 ---
 
-# Overtime Tax Withholding: Why Your Extra Hours Feel Taxed More
+# Overtime Tax Withholding: Why It Feels Taxed More
 
 The heavier your overtime week, the heavier your paycheck's tax percentage looks. It's not your imagination — and it's not the tax code punishing extra work. **Withholding systems make a forecasting error on large checks**, charging a bigger slice upfront than the law actually collects.
 

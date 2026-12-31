@@ -1,6 +1,6 @@
 ---
 title: "Bonus Tax Calculator Mistakes: 5 Things People Get Wrong"
-description: "Most bonus tax errors come from five fixable mistakes — ignoring FICA caps, using the wrong method, forgetting state tax, and more. Here's how to get the estimate right."
+description: "Most bonus tax errors come from five fixable mistakes — ignoring FICA caps, using the wrong method, forgetting state tax, and more."
 slug: bonus-calculator-mistakes
 published: true
 order: 8

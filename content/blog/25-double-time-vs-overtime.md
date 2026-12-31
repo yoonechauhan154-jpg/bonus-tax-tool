@@ -1,12 +1,12 @@
 ---
-title: "Double Time vs Overtime: What's the Difference and How Is Each Taxed?"
-description: "Double time pays 2× your rate for holidays and extreme hours — but federal law doesn't require it. See where it exists, how it's taxed, and what the new deduction covers."
+title: "Double Time vs Overtime: Difference and Tax Rules"
+description: "Double time pays 2× your rate for holidays and extreme hours — but federal law doesn't require it. See where it exists, how it's taxed, and what the new."
 slug: double-time-vs-overtime
 published: true
 order: 25
 ---
 
-# Double Time vs Overtime: What's the Difference and How Is Each Taxed?
+# Double Time vs Overtime: Difference and Tax Rules
 
 Time-and-a-half is federal law. **Double time is not.** The 2× rate that shows up on holiday shifts, extreme-hour days, and union contracts comes from state law or employer policy — and the tax treatment of the two rates differs in one important way that most summaries miss.
 

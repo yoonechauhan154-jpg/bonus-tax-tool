@@ -1,6 +1,6 @@
 ---
 title: "How to Get Bonus Tax Withholding Back on Your Tax Return"
-description: "If your bonus was overwithheld at 22% or via the aggregate method, the excess comes back as a refund. Here's exactly how the reconciliation works — and how to claim it."
+description: "If your bonus was overwithheld at 22% or via the aggregate method, the excess comes back as a refund. Here's exactly how the reconciliation works — and how."
 slug: get-bonus-tax-withholding-back
 published: true
 order: 10

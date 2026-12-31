@@ -1,12 +1,12 @@
 ---
-title: "Supplemental Wages Explained: Bonuses, Commissions, and Severance Pay"
-description: "Bonuses, commissions, severance, back pay, and awards all count as supplemental wages — which changes withholding, not your tax bill. See what's included and how each is handled."
+title: "Supplemental Wages Explained: Bonuses and Commissions"
+description: "Bonuses, commissions, severance, back pay, and awards all count as supplemental wages — which changes withholding, not your tax bill. See what's included."
 slug: supplemental-wages-explained
 published: true
 order: 32
 ---
 
-# Supplemental Wages Explained: Bonuses, Commissions, and Severance Pay
+# Supplemental Wages Explained: Bonuses and Commissions
 
 "Supplemental wages" is the IRS's label for pay that arrives outside your regular salary cycle — and the classification quietly shapes the withholding on most of the money people get excited about: bonuses, commissions, severance checks, and cash awards.
 

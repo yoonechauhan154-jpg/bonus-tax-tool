@@ -1,12 +1,12 @@
 ---
-title: "How FICA Taxes Work: Social Security and Medicare Explained Simply"
-description: "FICA takes 7.65% of every paycheck — 6.2% Social Security up to $184,500 and 1.45% Medicare with no cap. See what you pay, what your employer pays, and what you get back."
+title: "How FICA Taxes Work: Social Security and Medicare"
+description: "FICA takes 7.65% of every paycheck — 6.2% Social Security up to $184,500 and 1.45% Medicare with no cap."
 slug: how-fica-taxes-work
 published: true
 order: 33
 ---
 
-# How FICA Taxes Work: Social Security and Medicare Explained Simply
+# How FICA Taxes Work: Social Security and Medicare
 
 FICA is the most consistent deduction of your working life. Unlike income tax withholding — which flexes with your W-4, fluctuates with big checks, and reconciles every April — FICA takes the same percentage of every wage dollar, every pay period, with almost no exceptions.
 

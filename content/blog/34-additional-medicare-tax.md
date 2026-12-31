@@ -1,6 +1,6 @@
 ---
 title: "What Is the Additional Medicare Tax and Who Has to Pay It?"
-description: "The 0.9% Additional Medicare Tax hits wages over $200,000 — but the withholding trigger doesn't match the actual thresholds, which is why joint filers get surprise bills."
+description: "The 0.9% Additional Medicare Tax hits wages over $200,000 — but the withholding trigger doesn't match the actual thresholds, which is why joint filers get."
 slug: additional-medicare-tax
 published: true
 order: 34

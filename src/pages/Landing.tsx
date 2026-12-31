@@ -47,7 +47,7 @@ const NO_TAX_STATES = TAX_CONFIG.states
 export default function Landing() {
   useEffect(() => {
     setPageMeta({
-      title: "Bonus Tax Calculator 2026 - Calculate Tax on Your Bonus by State",
+      title: "Bonus Tax Calculator 2026: Tax on Your Bonus by State",
       description:
         "Free bonus tax calculator for 2026. See your net take-home after federal 22% supplemental withholding, FICA, and state income tax for all 50 states and DC. Compare flat vs. aggregate methods instantly.",
       path: "/",

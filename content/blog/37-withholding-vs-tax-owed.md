@@ -1,12 +1,12 @@
 ---
-title: "Tax Withholding vs Tax Owed: Why You Might Get a Refund or Owe Money"
-description: "Your refund isn't a reward and a balance due isn't a punishment — both are arithmetic between prepaid withholding and actual liability. See what drives each outcome."
+title: "Tax Withholding vs Tax Owed: Refund or Bill?"
+description: "Your refund isn't a reward and a balance due isn't a punishment — both are arithmetic between prepaid withholding and actual liability."
 slug: withholding-vs-tax-owed
 published: true
 order: 37
 ---
 
-# Tax Withholding vs Tax Owed: Why You Might Get a Refund or Owe Money
+# Tax Withholding vs Tax Owed: Refund or Bill?
 
 April's emotional weather — refund joy or balance-due dread — comes from a single comparison most people never see written down:
 

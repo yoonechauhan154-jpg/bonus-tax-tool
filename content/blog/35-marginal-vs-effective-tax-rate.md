@@ -1,12 +1,12 @@
 ---
-title: "Marginal Tax Rate vs Effective Tax Rate: What's the Difference?"
-description: "Your marginal rate prices your next dollar; your effective rate prices your whole income. Confusing them costs real money — here's the difference, with the math that proves it."
+title: "Marginal vs Effective Tax Rate: The Difference"
+description: "Your marginal rate prices your next dollar; your effective rate prices your whole income. Confusing them costs real money — here's the difference, with the."
 slug: marginal-vs-effective-tax-rate
 published: true
 order: 35
 ---
 
-# Marginal Tax Rate vs Effective Tax Rate: What's the Difference?
+# Marginal vs Effective Tax Rate: The Difference
 
 Two rates describe your taxes, and mixing them up is expensive. People refuse raises because they confuse one with the other, miscalculate what a bonus really costs, and overestimate what a 401(k) contribution saves.
 

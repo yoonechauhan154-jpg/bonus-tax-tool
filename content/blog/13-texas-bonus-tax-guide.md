@@ -1,12 +1,12 @@
 ---
-title: "Texas Bonus Tax Guide: Why You Pay Less on Bonuses (No State Income Tax)"
-description: "Texas charges zero state income tax on bonuses. See exactly what you keep after federal withholding and FICA — and how the same bonus shrinks in high-tax states."
+title: "Texas Bonus Tax Guide 2026: No State Income Tax"
+description: "Texas charges zero state income tax on bonuses. See exactly what you keep after federal withholding and FICA — and how the same bonus shrinks in high-tax."
 slug: texas-bonus-tax-guide
 published: true
 order: 13
 ---
 
-# Texas Bonus Tax Guide: Why You Pay Less on Bonuses (No State Income Tax)
+# Texas Bonus Tax Guide 2026: No State Income Tax
 
 Texas employees keep more of every bonus than workers in almost any other state. The reason is simple: **Texas levies no state income tax on wages**, so the state withholding line on your bonus pay stub is $0.
 

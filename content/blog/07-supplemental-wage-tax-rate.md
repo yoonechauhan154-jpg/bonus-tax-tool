@@ -1,12 +1,12 @@
 ---
-title: "What Is the Supplemental Wage Tax Rate and How Does It Affect You?"
-description: "Supplemental wages — bonuses, commissions, overtime — are withheld at a flat 22% federal rate. Learn what counts as supplemental, when the 37% rule kicks in, and what it means for your paycheck."
+title: "Supplemental Wage Tax Rate 2026: What It Means for You"
+description: "Supplemental wages — bonuses, commissions, overtime — are withheld at a flat 22% federal rate. Learn what counts as supplemental, when the 37% rule kicks."
 slug: supplemental-wage-tax-rate
 published: true
 order: 7
 ---
 
-# What Is the Supplemental Wage Tax Rate and How Does It Affect You?
+# Supplemental Wage Tax Rate 2026: What It Means for You
 
 If you've ever noticed a commission check, bonus, or overtime payment withheld at exactly 22% — regardless of your salary — you've seen the supplemental wage rate in action. It's one of the most misunderstood numbers in payroll, and it affects millions of paychecks every year.
 

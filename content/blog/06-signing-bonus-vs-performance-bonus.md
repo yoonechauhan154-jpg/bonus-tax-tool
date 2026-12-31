@@ -1,12 +1,12 @@
 ---
-title: "Signing Bonus vs Performance Bonus: Are They Taxed Differently?"
-description: "Both are supplemental wages withheld the same way — but signing bonuses carry clawback risk and repayment deductions most people miss. Here's how they actually differ."
+title: "Signing vs Performance Bonus: Taxed Differently?"
+description: "Both are supplemental wages withheld the same way — but signing bonuses carry clawback risk and repayment deductions most people miss. Here's how they."
 slug: signing-vs-performance-bonus
 published: true
 order: 6
 ---
 
-# Signing Bonus vs Performance Bonus: Are They Taxed Differently?
+# Signing vs Performance Bonus: Taxed Differently?
 
 Short answer: **no — the tax treatment is identical.** Both are supplemental wages, both get the flat 22% federal withholding (or the aggregate method), both carry FICA and state tax, and both land in Box 1 of your W-2 as ordinary income.
 

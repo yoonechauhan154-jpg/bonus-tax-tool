@@ -1,12 +1,12 @@
 ---
-title: "Does a Bonus Push You Into a Higher Tax Bracket? (Myth Busted)"
+title: "Does a Bonus Push You Into a Higher Tax Bracket?"
 description: "No — a bonus can't reduce your take-home by moving you into a higher bracket. Brackets only apply to the dollars inside them. Here's the math that proves it."
 slug: bonus-higher-tax-bracket-myth
 published: true
 order: 9
 ---
 
-# Does a Bonus Push You Into a Higher Tax Bracket? (Myth Busted)
+# Does a Bonus Push You Into a Higher Tax Bracket?
 
 It's the most persistent myth in personal finance: *turn down a raise or a bonus because it'll "put you in a higher tax bracket and cost you money."*
 

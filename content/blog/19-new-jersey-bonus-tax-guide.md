@@ -1,12 +1,12 @@
 ---
-title: "New Jersey Bonus Tax Calculator Guide: Rates and Rules Explained"
+title: "New Jersey Bonus Tax Guide 2026: Rates Explained"
 description: "New Jersey withholds bonuses through progressive brackets from 1.4% to 10.75% — plus UI/DI/FLI payroll taxes with caps. See the full Garden State math."
 slug: new-jersey-bonus-tax-guide
 published: true
 order: 19
 ---
 
-# New Jersey Bonus Tax Calculator Guide: Rates and Rules Explained
+# New Jersey Bonus Tax Guide 2026: Rates Explained
 
 New Jersey is one of the few states that refuses to make bonus withholding simple. There's **no flat supplemental rate** for bonuses — instead, employers run supplemental wages through the state's progressive brackets, from **1.4% at the bottom to 10.75% at the top** (with the top rate climbing toward 11.8% under scheduled increases for the highest incomes).
 

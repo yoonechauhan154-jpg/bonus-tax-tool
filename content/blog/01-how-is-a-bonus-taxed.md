@@ -1,6 +1,6 @@
 ---
 title: "How Is a Bonus Taxed? Complete Guide to Bonus Tax in 2026"
-description: "Bonuses are taxed as supplemental wages at 22% federal withholding plus FICA and state tax. Learn exactly how the math works in 2026 — and what you actually keep."
+description: "Bonuses are taxed as supplemental wages at 22% federal withholding plus FICA and state tax. Learn exactly how the math works in 2026 — and what you actually."
 slug: how-is-a-bonus-taxed
 published: true
 order: 1

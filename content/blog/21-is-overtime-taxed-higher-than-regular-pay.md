@@ -1,12 +1,12 @@
 ---
-title: "Is Overtime Pay Taxed Higher Than Regular Pay? (The Truth Explained)"
-description: "Overtime withholding can hit 30–40% on one paycheck while your real tax rate barely moves. See why the two numbers differ — and what the new overtime deduction changes."
+title: "Is Overtime Pay Taxed Higher Than Regular Pay?"
+description: "Overtime withholding can hit 30–40% on one paycheck while your real tax rate barely moves. See why the two numbers differ — and what the new overtime."
 slug: is-overtime-taxed-higher-than-regular-pay
 published: true
 order: 21
 ---
 
-# Is Overtime Pay Taxed Higher Than Regular Pay? (The Truth Explained)
+# Is Overtime Pay Taxed Higher Than Regular Pay?
 
 Check the pay stub after a heavy overtime week and the answer looks like yes: 30–40% gone, compared with the 20–25% that usually comes out of a regular check. Check the tax code, and the answer is no. **Overtime is taxed at exactly the same rates as regular pay** — the difference is *withholding mechanics*, not tax law.
 

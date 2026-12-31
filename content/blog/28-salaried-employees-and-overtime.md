@@ -1,6 +1,6 @@
 ---
 title: "Salaried Employees and Overtime: Are You Eligible?"
-description: "A salary doesn't end overtime rights — exemption does. See the three-part test, the $684/week threshold, salaried-nonexempt status, and how to check your classification."
+description: "A salary doesn't end overtime rights — exemption does. See the three-part test, the $684/week threshold, salaried-nonexempt status, and how to check your."
 slug: salaried-employees-and-overtime
 published: true
 order: 28
